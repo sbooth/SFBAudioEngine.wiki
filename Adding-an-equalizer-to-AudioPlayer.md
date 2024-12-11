@@ -36,7 +36,7 @@ class PlayerController {
 	}
 
 	// Reconnect the equalizer using the new format
-	func audioPlayer(_ audioPlayer: AudioPlayer, reconfigureProcessingGraph engine: AVAudioEngine, withFormat format: AVAudioFormat) -> AVAudioNode {
+	func audioPlayer(_ audioPlayer: AudioPlayer, reconfigureProcessingGraph engine: AVAudioEngine, with format: AVAudioFormat) -> AVAudioNode {
 		engine.disconnectNodeOutput(equalizer)
 		engine.connect(equalizer, to: engine.mainMixerNode, format: format)
 		return equalizer
