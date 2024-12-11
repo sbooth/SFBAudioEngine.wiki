@@ -7,7 +7,7 @@ For example, you can add an equalizer to the processing graph with code similar 
 ```swift
 class PlayerController {
 	let player: AudioPlayer
-	var equalizer: AVAudioUnitEffect! = nil
+	var equalizer: AVAudioUnitEQ! = nil
 
 	init() {
 		player = AudioPlayer()
