@@ -44,4 +44,4 @@ class PlayerController {
 }
 ```
 
-If might be necessary to insert a format converter `AVAudioUnit` (`kAudioUnitType_FormatConverter`) between  `mainMixerInputConnectionPoint.node` (typically this is the player node) and the equalizer if the equalizer does not support the player node's format.
+It might also be necessary to insert a format converter `AVAudioUnit` (`kAudioUnitType_FormatConverter`) before the equalizer if the equalizer does not support the new format.
